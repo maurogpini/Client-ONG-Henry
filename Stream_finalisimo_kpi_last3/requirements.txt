@@ -1,6 +1,12 @@
-streamlit
-streamlit_folium
-plotly
-matplotlib 
-folium
-Bs4
+# Tested with Python 3.12. Run from the repository root:
+#   streamlit run Stream_finalisimo_kpi_last3/Home.py
+streamlit==1.69.0
+streamlit-folium==0.29.0
+folium==1.0.0
+plotly==7.3.0
+matplotlib==3.11.2
+pandas==3.1.2
+numpy==2.5.5
+pillow==13.0.0
+requests==2.34.2
+beautifulsoup4==4.15.0
